@@ -1,0 +1,13 @@
+[build]
+  command = "yarn run build"
+  publish = "dist"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[edge_functions]]
+  path = "/*"
+  function = "ua_blocker_ef"
+
+[build.environment]
+  DENO_UNSTABLE_NPM_MODULE = "true"
