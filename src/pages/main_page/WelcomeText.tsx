@@ -18,9 +18,12 @@ const WelcomeText: FunctionComponent = () => {
                 <img
                     src="https://github.com/twitter/twemoji/blob/master/assets/72x72/1f1f5-1f1f1.png?raw=true"
                     alt="Poland"
-                    width={36}
-                    height={36}
-                    style={{ borderRadius: "4px" }}
+                    width={42}
+                    height={42}
+                    style={{
+                        borderRadius: "4px",
+                        objectFit: "contain"
+                    }}
                 />
                 <img
                     src="/assets/apple.svg"
@@ -34,6 +37,7 @@ const WelcomeText: FunctionComponent = () => {
                     alt="Helium"
                     width={36}
                     height={36}
+                    style={{ objectFit: "contain" }}
                 />
             </div>
         </div>
