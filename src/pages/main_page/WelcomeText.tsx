@@ -18,7 +18,9 @@ const WelcomeText: FunctionComponent = () => {
                 }}
             />
             <img
-                src="/assets/firefox.png"
+                src="/assets/apple.svg"
+                    width={48}
+                    height={48}
                 style={{
                     position: "relative",
                     left: "50%",
@@ -27,7 +29,9 @@ const WelcomeText: FunctionComponent = () => {
                 }}
             />
              <img
-                src="/assets/arch.png"
+                src="/assets/heliumbrowser.svg"
+                    width={48}
+                    height={48}
                 style={{
                     position: "relative",
                     left: "50%",
